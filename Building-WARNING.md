@@ -1,6 +1,6 @@
 # Build it yourself, but not for beginners. 
 
-**To build RX5808_pro_OSD you should have solder experience.**
+**To build RX5808_pro_OSD you must have solder experience.**
 
 This is required for the SPI patch on the RX module (as with the last project),
 but you need also patch some wires on the minimOSD.
