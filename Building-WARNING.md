@@ -11,4 +11,14 @@ I tried to choose pins to make it as easy as possible.
 I have taken a lot of photos how it should be done, but keep in mind..
 these boards are small... ;-)
 
+I have taken a lot of photos how it should be done, but keep in mind..
+these boards are small... ;-)
+
+For my equipment I build 2 different settings:
+
+1. As single channel standalon in my monitor (used on board 5V regulator to run with 12V)
+1. As "mod" for the 4 channel diversity (external 5V supply)
+
+
+
 Have fun.
