@@ -1,4 +1,4 @@
-# Build it yourself... not for beginners
+# Build it yourself, but not for beginners. 
 
 **To build RX5808_pro_OSD you should have solder experience.**
 
