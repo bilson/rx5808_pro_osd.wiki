@@ -2,6 +2,6 @@
 
 [Bachground Story](https://github.com/markohoepken/rx5808_pro_osd/wiki/Background-Story)
 
-[Building-WARNING](https://github.com/markohoepken/rx5808_pro_osd/wiki/Building-WARNING)
+[Building WARNING](https://github.com/markohoepken/rx5808_pro_osd/wiki/Building-WARNING)
 
-[How to update the firmware](https://github.com/markohoepken/rx5808_pro_osd/wiki/update-Firmware)
+[How to update the firmware](https://github.com/markohoepken/rx5808_pro_osd/wiki/Update-Firmware)
