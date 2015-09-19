@@ -16,7 +16,7 @@ Therefor I abandoned the "OSD" extention for the rx5808_pro.
 
 Than in the summer of 2015 I had some time to improve my copters. 
 I wanted to replace the stand alone OSD by minimOSD board and attach it to the NAZA lite.
-There is a great open source project from JÜRGEN CHECK.
+There is a great open source project from TeamRedFox001 ([minnazaosd](https://code.google.com/p/minnazaosd/)).
 
 When I looked to it the idea rose: Why not controlling the RX5808 with a minimOSD board?
 
