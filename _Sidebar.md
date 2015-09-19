@@ -7,3 +7,5 @@
 [How to update the firmware](https://github.com/markohoepken/rx5808_pro_osd/wiki/Update-Firmware)
 
 [Software compile](https://github.com/markohoepken/rx5808_pro_osd/wiki/software-compile)
+
+[Anatomy of an minimOSD 1.x board](https://github.com/markohoepken/rx5808_pro_osd/wiki/minimOSD-1-x)
