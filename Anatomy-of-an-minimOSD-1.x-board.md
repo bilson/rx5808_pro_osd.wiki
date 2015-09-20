@@ -1,10 +1,4 @@
-![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/minimOSD_overview.jpg)
-
 ![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/minimOSD_overview.png)
-
-
-![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/minimOSD_overview.tif)
-
 
 Out of the box the board has a connector with a UART / Reset / Power.
 
@@ -43,6 +37,3 @@ The Pins on the UART connector can be used as GPIO.
 Beside that the Pins on the ISP connector are also available. Nice detail: That is the SPI bus we need...
 
 The options 2 and 3 are best for this project.
-
-Variants: 1.2?? CHECK
-Sense input?
