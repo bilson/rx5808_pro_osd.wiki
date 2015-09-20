@@ -12,7 +12,7 @@ In the center there is the ISP port and you have a reset button and the "Pin 13 
 One special detail is the power supply of the board.
 You have 3 ways to use it:
 
-1.	Default configuration
+1.	**Default configuration**
 
     12V for OSD and camera with inbuild 5V switching regulator.
 
