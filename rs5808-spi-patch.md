@@ -55,6 +55,8 @@ BAD: This modules are no longer on sale
 
 Check the images for details:
 
+![Bottom old module](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_old_bottom.jpg)
+
 THE RED ARROW SPOTS THE VIA TO BE DRILLED
 
 RX5808 20120322 Patch
