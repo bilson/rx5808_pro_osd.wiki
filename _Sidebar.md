@@ -13,3 +13,7 @@
 [RS5808 SPI patch](https://github.com/markohoepken/rx5808_pro_osd/wiki/rs5808-spi-patch)
 
 [Wiring diagram](https://github.com/markohoepken/rx5808_pro_osd/wiki/wireing-diagram)
+
+[Build a mini tuner](https://github.com/markohoepken/rx5808_pro_osd/wiki/mini-tuner)
+
+[Pimp a diversity](https://github.com/markohoepken/rx5808_pro_osd/wiki/pimp-diversiy)
