@@ -42,3 +42,14 @@ This must be connected to an USB FTDI Adatper. Make sure the Reset pin is driven
 
 **NOTE: Cheap china minimOSD board may not have an Arduino Bootloader. This must be programmed with an ISP programmer accoring to the Arduino manuals. It is recommended to programm this before soldering wires to the ISP connector to make live easier. It works just to "insert and bend" a 6 pin 2x3 connector without solder. **
 
+### Add extra pins to the atmega328 CPU
+
+This is the most difficult task. You should have some solder experience or you will kill the board with shorts.
+
+I found this video showing a good method how to solder i a good manner.
+
+[YouTube video of patching minimOSD](https://www.youtube.com/watch?v=4Zf9QO-sk9E&feature=youtu.be&t=170)
+
+You must at least solder the SEL for the rx5808 (blue wire in diagram) and the RSSI signal (turkis wire).
+
+The power monitor is optinal, but helfful.
