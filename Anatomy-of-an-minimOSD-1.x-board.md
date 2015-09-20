@@ -1,4 +1,10 @@
+![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/minimOSD_overview.jpg)
+
 ![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/minimOSD_overview.png)
+
+
+![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/minimOSD_overview.tif)
+
 
 Out of the box the board has a connector with a UART / Reset / Power.
 
