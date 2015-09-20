@@ -18,7 +18,7 @@ You have 3 ways to use it:
 
     5V for the Arduino is coming from copter control or GPS (external)
 
-1.	Solder the "two" bridges
+1.	**Solder the "two" bridges 12V**
 
     OSD and the Arduino are now on the same 5V
 
@@ -26,11 +26,15 @@ You have 3 ways to use it:
 
     It has enough power to even power ~400mA for the GPS.
 
-1.	Same configuration as 2.
-	The 12V is NOT connected
-	The board is powered with 5V from the UART connector
+1.	**Solder the "two" bridges 5V**
 
-The Pins on the UART connector can be used as GPIO. Beside that the Pins on the ISP connector are also available. Nice detail: That is the SPI bus we need...
+   Same as the last configuration, but **NO 12V is connected**
+
+   The board is powered with 5V from the UART connector
+
+The Pins on the UART connector can be used as GPIO. 
+
+Beside that the Pins on the ISP connector are also available. Nice detail: That is the SPI bus we need...
 
 The options 2 and 3 are best for this project.
 
