@@ -14,8 +14,10 @@ You have 3 ways to use it:
 
 1.	Default configuration
 
-    12V for OSD and camera with inbuild 5V switching regulator
+    12V for OSD and camera with inbuild 5V switching regulator.
+
     5V for the Arduino is coming from copter control or GPS (external)
+
     Solder the "two" bridges
 1.	OSD and the Arduino are now on the same 5V
 	When you connect 12V to the input on the video side, the entire board is powered.
