@@ -46,7 +46,7 @@ This must be connected to an USB FTDI Adatper. Make sure the Reset pin is driven
 
 This is the most difficult task. You should have some solder experience or you will kill the board with shorts.
 
-I found this video showing a good method how to solder i a good manner.
+I found this video showing a good method how to solder in a good manner.
 
 [YouTube video of patching minimOSD](https://www.youtube.com/watch?v=4Zf9QO-sk9E&feature=youtu.be&t=170)
 
