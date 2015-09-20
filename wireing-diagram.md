@@ -34,5 +34,11 @@ As you see, is the keyboard connected to the RX and TX of the Adruino UART. This
 
 **IMPORTANT: Do not press any key during firmware update, since the RX/TX data gets corrupted. In case you ignored this by accident, simply disconnect your FTDI adapter and programm again.**
 
+### Update connector
 
+As update connector I added just a 4-pin connector. I used a 2.54mm connector (e.g. old 3S balance cable).
+
+This must be connected to an USB FTDI Adatper. Make sure the Reset pin is driven to the DTE of the FTDI adapter. Otherwise the Arduino GUI can not reset the board and therfore can not talk to the bootloader.
+
+**NOTE: Cheap china minimOSD board may not have an Arduino Bootloader. This must be programmed with an ISP programmer accoring to the Arduino manuals. It is recommended to programm this before soldering wires to the ISP connector to make live easier. It works just to "insert and bend" a 6 pin 2x3 connector without solder. **
 
