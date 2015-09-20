@@ -23,6 +23,7 @@ When I looked to it the idea rose: Why not controlling the RX5808 with a minimOS
 1. Power supply (switching one)
 
 **CON:**
+
 1. No real grapics
 1. Lack of IO pins on connectors
 1. No USB
