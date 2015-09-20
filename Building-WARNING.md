@@ -8,6 +8,11 @@ but you need also patch some wires on the minimOSD.
 I tried to choose pins to make it as easy as possible.
 **_This is TRICKY, but doable, but NOT for beginners._**
 
+This Video gives you some idear...
+
+[YouTube video of patching minimOSD](https://www.youtube.com/watch?v=4Zf9QO-sk9E&feature=youtu.be&t=170)
+
+
 I have taken a lot of photos how it should be done, but keep in mind..
 these boards are small... ;-)
 
