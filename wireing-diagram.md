@@ -11,7 +11,7 @@ Therefore the two solder jumper on top and bottom must be soldered.
 
 The system can be powered from 5V on the right side **OR** from 8-12V on the left side.
 
-**YOU MUST USE ONLY ONE SUPPLY AT A TIME. MAKE YOUR CHOICE.**
+**YOU MUST USE ONLY ONE SUPPLY AT A TIME. MAKE YOUR CHOICE DEPENDING OF YOU APPLICATION (5V or 12V).**
 
 The switching power supply on the minimOSD has enough power to source up to 400mA.
 This means it can power the rx5808 without any problems (needs 100mA according data sheet).
