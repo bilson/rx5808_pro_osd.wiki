@@ -41,7 +41,7 @@ Currently there are two version of the module (see printer backside):
     RX5808 (old version)
     RX5808 20120322 (Version 22th March 2012) 
 
-RX5808 (old version) Patch
+# RX5808 (old version) Patch
 
 Here the SPI_EN pin tight directly to GND. When the GND connection is loosen, an internal pullup resitor sets the required HIGH.
 
@@ -55,16 +55,22 @@ BAD: This modules are no longer on sale
 
 Check the images for details:
 
-![Bottom old module](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_old_bottom.jpg)
+![Old module BOTTOM](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_old_bottom.jpg)
 
 THE RED ARROW SPOTS THE VIA TO BE DRILLED
 
-RX5808 20120322 Patch
+![Old module TOP](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_old_top.jpg)
+
+# RX5808 20120322 Patch
 
 The new module has an pull down SMD resitor connected to the pin.
 
 FOR THIS OPERATION THE SHIELD COVER MUST BE REMOVED.
 
 The following pictures are showing the open module with the restor to be removed.
+
+![New module BOTTOM](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_new_bottom.jpg)
+
+![New module TOP](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_new_top.jpg)
 
 THE RED ARROW SPOTS TO THE RESTOR TO BE REMOVED 
