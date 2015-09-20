@@ -39,7 +39,7 @@ On future releases of the software addtional character updates may be required.
 
 If you update fails or did not work, you see all menues, but it look crappy (depents of your inital OSD version).
 
-
+![Wrong character set](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/characters_needs_update.jpg)
 
 This just means: Update the characters.
 
