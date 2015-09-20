@@ -1,1 +1,38 @@
+This wire diagram shows the complete wireing of the minimOSD and the rx5808.
+
 ![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/rx5808_pro_osd_wireing.png)
+
+## Special notes
+
+### Power supply
+
+The power supply of the OSD chip and the Arduino will come from ONE 5V supply.
+Therefore the two solder jumper on top and bottom must be soldered.
+
+The system can be powered from 5V on the right side **OR** from 8-12V on the left side.
+
+**YOU MUST USE ONLY ONE SUPPLY AT A TIME. MAKE YOUR CHOICE.**
+
+The switching power supply on the minimOSD has enough power to source up to 400mA.
+This means it can power the rx5808 without any problems (needs 100mA according data sheet).
+
+The power monitor with the resistor divider is optional.
+
+### Connection of the rx5808
+
+The SPI bus is 5V tolerant, so the SPI can be connected directly to the Arduino.
+
+On the video there are NO exernal capacitors required, since they are already on the minimOSD board.
+
+### The keyboard
+
+The keyboard uses just 2 wires for 3 keys. This is possible by adding diodes and a software driver that "tries" all directions. This is simple to wire, but only one key at a time can be detected.
+
+For minimum operation, the MODE and UP key is required.
+
+As you see, is the keyboard connected to the RX and TX of the Adruino UART. This works since the ports can be used as GPIO.
+
+**IMPORTANT: Do not press any key during firmware update, since the RX/TX data gets corrupted. In case you ignored this by accident, simply disconnect your FTDI adapter and programm again.**
+
+
+
