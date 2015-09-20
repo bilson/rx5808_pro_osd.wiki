@@ -1,4 +1,4 @@
-One library is required for the compile. Copy the content of the libraries directory to you Adruino installation path (CHECK... GEHT DAS AUCH ANDERS?)
+One library is required for the compile. Copy the content of the libraries directory to you Adruino installation path.
 
 In case you have already the library (from other projects), It your responsibility to replace it or not.
 The software has been build and does work with the libs in the project.
