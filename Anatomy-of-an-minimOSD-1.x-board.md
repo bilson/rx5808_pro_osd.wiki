@@ -37,6 +37,3 @@ The Pins on the UART connector can be used as GPIO.
 Beside that the Pins on the ISP connector are also available. Nice detail: That is the SPI bus we need...
 
 The options 2 and 3 are best for this project.
-
-Variants: 1.2?? CHECK
-Sense input?
