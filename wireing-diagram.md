@@ -1,1 +1,1 @@
-![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/rx5808_pro_osd_wirering.png)
+![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/rx5808_pro_osd_wireing.png)
