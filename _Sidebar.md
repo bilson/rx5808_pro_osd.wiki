@@ -18,4 +18,4 @@
 
 [Build a mini tuner](https://github.com/markohoepken/rx5808_pro_osd/wiki/mini-tuner)
 
-[Pimp a diversity](https://github.com/markohoepken/rx5808_pro_osd/wiki/pimp-diversiy)
+[Pimp a diversity](https://github.com/markohoepken/rx5808_pro_osd/wiki/pimp-diversity)
