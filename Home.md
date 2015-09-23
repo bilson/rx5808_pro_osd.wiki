@@ -9,7 +9,7 @@ It is based on the MinimOSD... and has an OSD interface.
 
 This video shows how it look like:
 
-VIDEO.
+<iframe width="640" height="360" src="https://www.youtube.com/embed/uMBqOuJBiWQ" frameborder="0" allowfullscreen></iframe>
 
 This wiki page gives all the information to build you own OSD controller.
 
