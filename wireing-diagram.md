@@ -52,4 +52,4 @@ I found this video showing a good method how to solder in a good manner.
 
 You must at least solder the SEL for the rx5808 (blue wire in diagram) and the RSSI signal (turkis wire).
 
-The power monitor is optinal, but helfful.
+The power monitor is optinal, but helpfull.
