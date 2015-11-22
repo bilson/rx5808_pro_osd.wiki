@@ -38,7 +38,9 @@ On future releases of the software addtional character updates may be required.
 
 If you update fails or did not work, you see all menues, but it look crappy (depents of your inital OSD version).
 
-NOTE: I added a test font file (other_OSD_Charset_update_test.mcm) from a differen OSD project to check the update by cross programming it and see the results.
-![Wrong character set](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/characters_needs_update.jpg)
+NOTE: I added a test font file (other_OSD_Charset_update_test.mcm) from a different OSD project to check the update by cross programming it and see the results.
+
+![Wrong character set]
+(https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/characters_needs_update.jpg)
 
 This just means: Update the characters.
