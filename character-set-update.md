@@ -29,7 +29,7 @@ The procedure is like this:
 1. After some seconds the TeraTerm should print "Waiting for Character Update"
 1. Now select on the TeraTerm File -> Send File.
 1. Choose the "rx5808_pro_osd_Charset.mcm" file in the char_set folder
-1. You will see in the TermTerm Window the update process (takes ~30 seconds)
+1. You will see in the TermTerm Window the update process (takes ~40 seconds)
 1. When the update is done, the terminal prints "Font update done" and the system will restart.
 
 This update is only required one time, since the characters are stored in an eeprom in the OSD chip.
