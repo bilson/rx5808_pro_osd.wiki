@@ -41,6 +41,6 @@ If you update fails or did not work, you see all menues, but it look crappy (dep
 NOTE: I added a test font file (other_OSD_Charset_update_test.mcm) from a different OSD project to check the update by cross programming it and see the results.
 
 ![Wrong character set]
-(https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/characters_needs_update.jpg)
+(https://raw.githubusercontent.com/wiki/bilson/rx5808_pro_osd/images/general/characters_needs_update.jpg)
 
 This just means: Update the characters.

@@ -1,6 +1,6 @@
 This wire diagram shows the complete wireing of the minimOSD and the rx5808.
 
-![minimosd Anatomy](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/general/rx5808_pro_osd_wireing.png)
+![minimosd Anatomy](https://raw.githubusercontent.com/wiki/bilson/rx5808_pro_osd/images/general/rx5808_pro_osd_wireing.png)
 
 ## Special notes
 

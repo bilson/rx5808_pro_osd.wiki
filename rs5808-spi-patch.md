@@ -55,11 +55,11 @@ BAD: This modules are no longer on sale
 
 Check the images for details:
 
-![Old module BOTTOM](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_old_bottom.jpg)
+![Old module BOTTOM](https://raw.githubusercontent.com/wiki/bilson/rx5808_pro_osd/images/spi_patch/rx5808_old_bottom.jpg)
 
 THE RED ARROW SPOTS THE VIA TO BE DRILLED
 
-![Old module TOP](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_old_top.jpg)
+![Old module TOP](https://raw.githubusercontent.com/wiki/bilson/rx5808_pro_osd/images/spi_patch/rx5808_old_top.jpg)
 
 # RX5808 20120322 Patch
 
@@ -69,8 +69,8 @@ FOR THIS OPERATION THE SHIELD COVER MUST BE REMOVED.
 
 The following pictures are showing the open module with the restor to be removed.
 
-![New module BOTTOM](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_new_bottom.jpg)
+![New module BOTTOM](https://raw.githubusercontent.com/wiki/bilson/rx5808_pro_osd/images/spi_patch/rx5808_new_bottom.jpg)
 
-![New module TOP](https://raw.githubusercontent.com/wiki/markohoepken/rx5808_pro_osd/images/spi_patch/rx5808_new_top.jpg)
+![New module TOP](https://raw.githubusercontent.com/wiki/bilson/rx5808_pro_osd/images/spi_patch/rx5808_new_top.jpg)
 
 THE RED ARROW SPOTS TO THE RESTOR TO BE REMOVED 
